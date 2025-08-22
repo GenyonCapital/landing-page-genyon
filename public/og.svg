@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#34d399"/>
+      <stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="#0a0a0a"/>
+  <circle cx="300" cy="100" r="240" fill="#10b9810F"/>
+  <circle cx="900" cy="530" r="200" fill="#22d3ee0F"/>
+  <text x="80" y="300" font-size="72" font-family="Inter, Arial, Helvetica, sans-serif" fill="white" opacity="0.96">GENYON — Organic Algorithm</text>
+  <text x="80" y="380" font-size="36" font-family="Inter, Arial, Helvetica, sans-serif" fill="url(#g)">Developed with science. Powered by AI.</text>
+</svg>
